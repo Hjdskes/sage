@@ -43,7 +43,7 @@ jobs:
           fail_on_negative_difference: true
           only_list_changed_files: true
       - name: Comment coverage summary on PR
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         if: steps.coverage.outputs.file != '' && github.event_name == 'pull_request' && (success() || failure())
         with:
           hide_and_recreate: true
